@@ -1,0 +1,200 @@
+.container{
+    border: 2px solid rgb(245, 241, 241);
+    position: relative;
+}
+.container h2{
+    position: absolute;
+    top: 50%;              
+    left: 50%;              
+    transform: translate(-50%, -50%);  
+    color:white;         
+}
+.container span{
+    background: black;
+}
+.container2{
+    border: 2px solid rgb(250, 248, 248);
+    width: auto;
+}
+.child1{
+    border: 2px solid rgb(253, 252, 252);
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+}
+.subchild1{
+   position:relative;
+}
+.subchild1 img{
+    width: 100%;
+    height: auto;
+}
+.subchild1 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.subchild2{
+    position: relative;
+}
+.subchild2 img{
+    width: 100%;
+    height: auto;
+}
+.subchild2 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.subchild3{
+    position: relative;
+}
+.subchild3 img{
+    width: 100%;
+    height: auto;
+}
+.subchild3 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.subchild4{
+    position: relative;
+}
+.subchild4 img{
+    width: 100%;
+    height: auto;
+}
+.subchild4 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.child2{
+    border: 2px solid rgb(251, 250, 250);
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+}
+.subchild5{
+   position:relative;
+}
+.subchild5 img{
+    width: 100%;
+    height: auto;
+}
+.subchild5 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.subchild6{
+    position: relative;
+}
+.subchild6 img{
+    width: 100%;
+    height: auto;
+}
+.subchild6 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.subchild7{
+    position: relative;
+}
+.subchild7 img{
+    width: 100%;
+    height: auto;
+}
+.subchild7 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.subchild8{
+    position: relative;
+}
+.subchild8 img{
+    width: 100%;
+    height: auto;
+}
+.subchild8 h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+.container3{
+    border: 2px solid rgb(244, 243, 243);
+    width: auto;
+    display: flex;
+    gap: 10px;
+}
+.child3{
+    border: 2px solid rgb(248, 245, 245);
+    padding: 10px;
+    gap: 10px;
+}
+img{
+    width: 100%;
+}
+.contact-btn {
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.child4{
+    border: 2px solid rgb(245, 242, 242);
+    padding: 10px;
+    gap: 10px; 
+}
+.child5{
+    border: 2px solid rgb(245, 243, 243);
+    padding: 10px;
+    gap: 10px; 
+}
+.child6{
+    border: 2px solid rgb(244, 242, 242);
+    padding: 10px;
+    gap: 10px; 
+}
+.container4{
+    padding: 50px;
+    border: 2px solid rgb(255, 253, 253);
+    gap: 30px;  
+}
+    input{
+        line-height:40px;
+}
+.container6{
+    height: 25px;
+    background-color: black;
+    color: white;
+}
+.container6 p{
+    text-align: center;
+}
